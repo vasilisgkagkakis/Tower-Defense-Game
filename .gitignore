@@ -84,3 +84,14 @@ crashlytics-build.properties
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+
+# Third-party assets: their licences don't allow sharing the raw files.
+# Download them yourself before opening the project (see README).
+/Assets/Downloaded stuff/
+/Assets/Downloaded stuff.meta
+/Assets/DeepSpaceSkyboxPack/
+/Assets/DeepSpaceSkyboxPack.meta
+# Mixamo models and their textures (their .meta files stay tracked)
+/Assets/Characters/**/*.fbx
+/Assets/Characters/**/*.png
+/Assets/Animations/*.fbx

@@ -2,6 +2,8 @@
 
 A comprehensive 3D tower defense game built with Unity, featuring procedural wave generation, strategic turret placement, and immersive sci-fi environments.
 
+**▶ [Play it in your browser on itch.io](https://trelobill.itch.io/nova-line)**. Nothing to install.
+
 ## Screenshots
 
 ### Main Menu
@@ -149,10 +151,20 @@ This project demonstrates proficiency in:
 - Mobile platform optimization
 - Steam Workshop integration for custom content
 
-## Installation & Building
+## Opening the project
 
-The game is designed for Windows PC deployment through Unity's build system. All assets are self-contained within the Unity project structure, utilizing both custom implementations and carefully selected Asset Store packages for enhanced visual quality.
+The easiest way to try the game is the [browser version on itch.io](https://trelobill.itch.io/nova-line).
 
----
+To open the project in Unity, you need **Unity 6000.1.8f1**. The game uses third-party models, textures and effects whose licences allow them inside a built game but not shared as raw files, so they are **not in this repository**. The scripts, prefabs, scenes, materials, animator controllers and game data are all here, but turrets, enemies and effects will show up as missing until you add the assets yourself.
 
-*This project represents a complete, polished tower defense experience showcasing advanced Unity development skills and comprehensive game design principles.*
+**Before you open the project in Unity**, download these and put them where they were:
+
+| Folder | What it is |
+|---|---|
+| `Assets/Downloaded stuff/` | Free asset packs for the turrets, missiles, bullets, explosions, walls, skybox and props: BulletTrail, Bullets, Cyberpunk Car, DeepSpaceSkyboxPack, GabrielAguiarProductions, HQ Explosions Pack FREE, Lowylpoly, Missile, Sci Fi Assets, Sci-Fi Styled Modular Pack, Sky_Protective_suit, TL_SS_Wall_01_Damage, Turret1, Turret2, homing missile |
+| `Assets/Characters/Enemy1–4/` | Four enemy characters from [Mixamo](https://www.mixamo.com), including Vanguard by T. Choonyung, with their textures |
+| `Assets/Animations/` | `Running.fbx` and `Sprint.fbx` from Mixamo |
+
+The `.meta` files of the Mixamo models are still in the repository. If you save a model under the same file name it had here (for example `Enemy1.fbx`), Unity links it back to the prefabs automatically. Open Unity only after the files are in place: Unity deletes `.meta` files whose asset is missing.
+
+To make your own build, use **File → Build Profiles**. The Web settings used for itch.io are already saved in the project: Gzip compression with decompression fallback and a 1280 × 720 canvas.
